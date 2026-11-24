@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linktree Versi Kita</title>
+<style>
+body {
+background-color: #070d09;
+color: white;
+font-family: Arial, sans-serif;
+font-size: 18px;
+text-align: center;
+padding: 24px 16px;
+}
+
+h1 {
+color: orange;
+margin: 0 0 8px 0;
+}
+
+.profil {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 20px;
+max-width: 520px;
+margin: 0 auto 28px auto;
+text-align: left;
+}
+
+.profil img {
+width: 120px;
+height: 120px;
+border-radius: 50%;
+object-fit: cover;
+}
+
+.profil p {
+margin: 0;
+}
+
+ul {
+display: flex;
+flex-direction: column;
+gap: 12px;
+list-style: none;
+padding: 0;
+max-width: 320px;
+margin: 0 auto;
+}
+
+a {
+display: block;
+background-color: #3ddc84;
+color: #070d09;
+padding: 14px;
+border: 2px solid #3ddc84;
+border-radius: 12px;
+font-weight: bold;
+text-decoration: none;
+}
+
+a:hover {
+background-color: #ff9f1c;
+border-color: #ff9f1c;
+}
+
+@media (max-width: 600px) {
+.profil {
+flex-direction: column;
+text-align: center;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="profil">
+<img src="foto.png" alt="Foto profil Nama Kamu">
+<div>
+<h1>Nama Kamu</h1>
+<p>Siswa PPLG di SMK Cyber Media. Suka ngoding dan main game.</p>
+</div>
+</div>
+
+<ul>
+<li><a href="https://www.instagram.com/">Instagram Sekolah</a></li>
+<li><a href="https://www.youtube.com/">YouTube Favorit</a></li>
+<li><a href="https://github.com/">GitHub Saya</a></li>
+<li><a href="https://www.tiktok.com/">TikTok</a></li>
+</ul>
+
+</body>
+</html>

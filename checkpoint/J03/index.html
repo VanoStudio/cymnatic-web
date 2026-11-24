@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linktree Versi Kita</title>
+<style>
+body {
+background-color: #070d09;
+color: white;
+font-family: Arial, sans-serif;
+font-size: 18px;
+text-align: center;
+padding: 24px 16px;
+}
+
+h1 {
+color: orange;
+margin: 0 0 8px 0;
+}
+
+.profil {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 20px;
+max-width: 520px;
+margin: 0 auto 28px auto;
+text-align: left;
+}
+
+.profil img {
+width: 120px;
+height: 120px;
+border-radius: 50%;
+object-fit: cover;
+}
+
+.profil p {
+margin: 0;
+}
+
+ul {
+display: flex;
+flex-direction: column;
+gap: 12px;
+list-style: none;
+padding: 0;
+max-width: 320px;
+margin: 0 auto;
+}
+
+a {
+display: block;
+background-color: #3ddc84;
+color: #070d09;
+padding: 14px;
+border: 2px solid #3ddc84;
+border-radius: 12px;
+font-weight: bold;
+text-decoration: none;
+}
+
+a:hover {
+background-color: #ff9f1c;
+border-color: #ff9f1c;
+}
+
+input {
+padding: 10px;
+border: 2px solid #3ddc84;
+border-radius: 8px;
+background-color: #0b1510;
+color: white;
+font-size: 16px;
+}
+
+button {
+padding: 10px 18px;
+border: none;
+border-radius: 8px;
+background-color: #ff9f1c;
+color: #070d09;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+}
+
+#sapaan {
+color: #ff9f1c;
+font-weight: bold;
+min-height: 1.5em;
+}
+
+body.terang {
+background-color: #f4f7f5;
+color: #070d09;
+}
+
+body.terang h1 {
+color: #c25e00;
+}
+
+body.terang input {
+background-color: white;
+color: #070d09;
+}
+
+.tema {
+margin-top: 28px;
+}
+
+@media (max-width: 600px) {
+.profil {
+flex-direction: column;
+text-align: center;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="profil">
+<img src="foto.png" alt="Foto profil Nama Kamu">
+<div>
+<h1>Nama Kamu</h1>
+<p>Siswa PPLG di SMK Cyber Media. Suka ngoding dan main game.</p>
+</div>
+</div>
+
+<input id="inputNama" type="text" placeholder="Ketik namamu di sini">
+<button onclick="sapa()">Sapa</button>
+<p id="sapaan"></p>
+
+<ul>
+<li><a href="https://www.instagram.com/">Instagram Sekolah</a></li>
+<li><a href="https://www.youtube.com/">YouTube Favorit</a></li>
+<li><a href="https://github.com/">GitHub Saya</a></li>
+<li><a href="https://www.tiktok.com/">TikTok</a></li>
+</ul>
+
+<button id="tombolTema" class="tema" onclick="gantiTema()">Mode Terang</button>
+
+<script>
+function sapa() {
+const nama = document.getElementById("inputNama").value.trim();
+const sapaan = document.getElementById("sapaan");
+if (nama === "") {
+sapaan.textContent = "Isi namamu dulu ya!";
+} else {
+sapaan.textContent = `Halo, ${nama}! Selamat datang di Linktree-ku.`;
+}
+}
+
+function gantiTema() {
+document.body.classList.toggle("terang");
+const tombol = document.getElementById("tombolTema");
+if (document.body.classList.contains("terang")) {
+tombol.textContent = "Mode Gelap";
+} else {
+tombol.textContent = "Mode Terang";
+}
+}
+</script>
+
+</body>
+</html>

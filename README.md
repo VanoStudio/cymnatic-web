@@ -10,8 +10,10 @@ Semua materi ada di folder `checkpoint`. Satu folder berisi hasil akhir satu per
 | `P02` | Linktree tahap 2 (list dan link) |
 | `P03` | Linktree tahap 3 (CSS dasar: warna dan font) |
 | `P04` | Linktree tahap 4 (box model, tombol, hover) |
+| `P05` | Linktree tahap 5 (flexbox, responsive) |
 | `J01` | JavaScript pertama (console.log, variabel, sapaan) |
 | `J02` | Halaman yang menjawab (function, onclick, input, if else) |
+| `J03` | Linktree yang punya mood (ganti tema terang dan gelap) |
 
 Kode `P` untuk pertemuan HTML dan CSS (Selasa), kode `J` untuk pertemuan JavaScript (Kamis).
 
