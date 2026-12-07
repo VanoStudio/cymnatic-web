@@ -23,6 +23,10 @@ Tertinggal atau file hilang? Pakai folder pertemuan sebelumnya sebagai titik awa
 
 Slide tiap pertemuan ada di folder `slide` (satu folder per pertemuan, isinya gambar per halaman dan pembaca slide). PDF-nya ada di folder `unduh`. Keduanya tampil di halaman Pusat Materi, dikelompokkan per jalur: Python, HTML dan CSS, JavaScript.
 
+## Latihan soal
+
+Folder `latihan` berisi soal latihan per pertemuan (pilihan ganda dengan pembahasan). Soalnya berasal dari file Quizizz, diacak tiap kali main, tanpa timer dan tanpa login. Tombol Latihan ada di setiap kartu pertemuan.
+
 ## Di komputer lab
 
 1. Klik dua kali `Update_Cymnatic.bat`.
