@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Linktree Versi Kita</title>
 <style>
 body {
@@ -21,11 +22,23 @@ list-style: none;
 padding: 0;
 max-width: 320px;
 margin: 0 auto;
+
+display: flex;
+flex-direction: column;
+gap: 12px;
 }
 
-li {
-margin-bottom: 12px;
+@media (max-width: 600px) {
+    .profil{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .contentPorfil{
+        text-align: center;
+    }
 }
+
 
 a {
 display: block;
@@ -67,13 +80,37 @@ cursor: pointer;
 color: #ff9f1c;
 font-weight: bold;
 }
+
+.profil {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 20px;
+
+}
+
+img{
+    width: 200px;
+    height:200px;
+    border-radius: 10%;
+    border: 2px solid #3ddc84;
+}
+
+
 </style>
 </head>
 <body>
 
 <h1>Nama Kamu</h1>
-<img src="foto.png" alt="Foto profil Nama Kamu" width="200">
-<p>Siswa PPLG di SMK Cyber Media. Suka ngoding dan main game.</p>
+<div class="profil">
+    <img src="foto.png" alt="Foto profil Nama Kamu" width="200">
+    <div class="contentPorfil">
+        <h1>Stevano Sunuprakoso Sosroraharjo</h1>
+        <p>Siswa PPLG di SMK Cyber Media. Suka ngoding dan main game.</p>
+
+    </div>
+
+</div>
 
 <input id="inputNama" type="text" placeholder="Ketik namamu di sini">
 <button onclick="sapa()">Sapa</button>

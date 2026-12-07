@@ -19,6 +19,10 @@ Kode `P` untuk pertemuan HTML dan CSS (Selasa), kode `J` untuk pertemuan JavaScr
 
 Tertinggal atau file hilang? Pakai folder pertemuan sebelumnya sebagai titik awal.
 
+## Slide dan PDF
+
+Slide tiap pertemuan ada di folder `slide` (satu folder per pertemuan, isinya gambar per halaman dan pembaca slide). PDF-nya ada di folder `unduh`. Keduanya tampil di halaman Pusat Materi, dikelompokkan per jalur: Python, HTML dan CSS, JavaScript.
+
 ## Di komputer lab
 
 1. Klik dua kali `Update_Cymnatic.bat`.
