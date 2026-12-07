@@ -27,6 +27,10 @@ Slide tiap pertemuan ada di folder `slide` (satu folder per pertemuan, isinya ga
 
 Folder `latihan` berisi soal latihan per pertemuan (pilihan ganda dengan pembahasan). Soalnya berasal dari file Quizizz, diacak tiap kali main, tanpa timer dan tanpa login. Tombol Latihan ada di setiap kartu pertemuan.
 
+## Unduh kode per pertemuan
+
+Folder `unduh/kode` berisi ZIP hasil akhir tiap pertemuan HTML dan JavaScript (P01 sampai P05, J01 sampai J03), lengkap dengan pengaturan VS Code dan saran ekstensi Live Server. Tombol Kode ada di setiap kartu pertemuan.
+
 ## Di komputer lab
 
 1. Klik dua kali `Update_Cymnatic.bat`.
